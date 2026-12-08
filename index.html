@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | วิทยา ฤทตพรหม</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-violet-50 text-slate-800" data-page="home">
+<header class="sticky top-0 z-40 bg-violet-950 shadow">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="text-white font-bold text-lg">วิทยา <span class="text-amber-300">Portfolio</span></a>
+    <!-- เมนูด้านบนขวา -->
+    <nav class="hidden md:flex gap-7 ml-auto">
+      <a href="index.html" class="py-1 text-amber-300 font-semibold border-b-2 border-amber-300">หน้าแรก</a>
+      <a href="about.html" class="py-1 text-violet-100 hover:text-white">ประวัติ</a>
+      <a href="projects.html" class="py-1 text-violet-100 hover:text-white">ผลงาน</a>
+      <a href="activities.html" class="py-1 text-violet-100 hover:text-white">กิจกรรม</a>
+      <a href="contact.html" class="py-1 text-violet-100 hover:text-white">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เมนู" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden flex flex-col px-5 pb-4 gap-3">
+      <a href="index.html" class="py-1 block text-amber-300 font-semibold border-b-2 border-amber-300">หน้าแรก</a>
+      <a href="about.html" class="py-1 block text-violet-100 hover:text-white">ประวัติ</a>
+      <a href="projects.html" class="py-1 block text-violet-100 hover:text-white">ผลงาน</a>
+      <a href="activities.html" class="py-1 block text-violet-100 hover:text-white">กิจกรรม</a>
+      <a href="contact.html" class="py-1 block text-violet-100 hover:text-white">ติดต่อ</a>
+  </nav>
+</header>
+<main>
+<section class="bg-gradient-to-br from-violet-950 via-violet-900 to-slate-900 text-white">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-amber-300 mb-3">Portfolio สำหรับ TCAS รอบที่ 1</p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">สวัสดีครับ ผมนายวิทยา ฤทตพรหม</h1>
+      <p class="mt-4 text-violet-200 leading-relaxed">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา ผมตั้งใจเข้าศึกษาต่อ <b class="text-white">คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</b></p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="projects.html" class="bg-amber-400 text-violet-950 font-semibold px-6 py-3 rounded-lg hover:bg-amber-300">ดูผลงาน</a>
+        <a href="contact.html" class="border border-violet-300 px-6 py-3 rounded-lg hover:bg-white/10">ติดต่อผม</a>
+      </div>
+  </div>
+  <div class="aspect-square max-w-sm mx-auto w-full rounded-3xl overflow-hidden border-8 border-white shadow-lg">
+    <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+    <img src="images/unnamed (3).webp" alt="รูปโปรไฟล์" class="w-full h-full object-cover">
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-5 mt-16">
+  <h2 class="text-2xl font-bold text-violet-900">ผลงานเด่น</h2>
+  <div class="grid gap-6 mt-6 md:grid-cols-3">
+    <a href="projects.html" class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นปกผลงานเด่นที่ 1: images/featured1.jpg -->
+      <img src="images/unnamed (2).webp" alt="ผลงานเด่น 1" class="aspect-video w-full object-cover">
+      <div class="p-4"><h3 class="font-semibold">แอปติดตามขยะรีไซเคิลในโรงเรียน</h3><p class="text-sm text-slate-600 mt-1">โครงงานคอมพิวเตอร์ ชนะเลิศระดับโรงเรียน</p></div>
+    </a>
+    <a href="projects.html" class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นปกผลงานเด่นที่ 2: images/featured2.jpg -->
+      <img src="images/unnamed (1).webp" alt="ผลงานเด่น 2" class="aspect-video w-full object-cover">
+      <div class="p-4"><h3 class="font-semibold">เครื่องวัดคุณภาพน้ำด้วย Arduino</h3><p class="text-sm text-slate-600 mt-1">โครงงานวิทยาศาสตร์ รางวัลเหรียญทอง</p></div>
+    </a>
+    <a href="projects.html" class="bg-white rounded-xl overflow-hidden shadow hover:shadow-lg">
+      <!-- เปลี่ยนเป็นปกผลงานเด่นที่ 3: images/featured3.jpg -->
+      <img src="images/unnamed.webp" alt="ผลงานเด่น 3" class="aspect-video w-full object-cover">
+      <div class="p-4"><h3 class="font-semibold">ค่ายอาสาสอนโค้ดดิ้งให้น้อง</h3><p class="text-sm text-slate-600 mt-1">กิจกรรมจิตอาสา 40 ชั่วโมง</p></div>
+    </a>
+  </div>
+</section>
+</main>
+<footer class="bg-violet-950 text-violet-200 mt-20">
+  <div class="max-w-6xl mx-auto px-5 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="text-white font-bold text-base mb-2">นายวิทยา ฤทตพรหม</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+    <div><p class="text-white font-semibold mb-2">เมนู</p><div class="flex flex-wrap gap-x-4 gap-y-1"><a href="index.html" class="hover:text-amber-300">หน้าแรก</a><a href="about.html" class="hover:text-amber-300">ประวัติ</a><a href="projects.html" class="hover:text-amber-300">ผลงาน</a><a href="activities.html" class="hover:text-amber-300">กิจกรรม</a><a href="contact.html" class="hover:text-amber-300">ติดต่อ</a></div></div>
+    <div><p class="text-white font-semibold mb-2">ติดต่อ</p><p>wittaya.portfolio@email.com</p><p>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs py-4 border-t border-violet-800">© 2026 Wittaya Ruttapom — Portfolio for TCAS</p>
+</footer>
+<script>
+// รูปแตก -> แสดงภาพสำรอง
+document.addEventListener("error",e=>{if(e.target.tagName==="IMG"&&!e.target.dataset.fb){e.target.dataset.fb=1;e.target.src="https://placehold.co/900x600/ede9fe/5b21b6?text=Image"}},true);
+// Lightbox: ใส่ data-lightbox ที่ <img>
+const lb=document.createElement("div");
+lb.className="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 cursor-zoom-out";
+lb.innerHTML='<img class="max-h-[90vh] max-w-full rounded-lg shadow-2xl"><button class="absolute top-4 right-5 text-white text-4xl" aria-label="ปิด">&times;</button>';
+document.body.appendChild(lb);
+lb.onclick=()=>lb.classList.replace("flex","hidden");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.replace("flex","hidden")});
+document.querySelectorAll("img[data-lightbox]").forEach(i=>{i.classList.add("cursor-zoom-in");i.onclick=()=>{lb.querySelector("img").src=i.src.replace(/w=\d+/,"w=1600");lb.classList.replace("hidden","flex")}});
+</script>
+</body></html>
